@@ -2,6 +2,12 @@
 Changelog
 =========
 
+5.2.20.0 (2026-12-02)
+=====================
+
+* Upgrade Django to 5.2.20
+  see https://www.djangoproject.com/weblog/2026/dec/02/security-releases/ for details
+
 5.2.19.0 (2026-11-03)
 =====================
 
